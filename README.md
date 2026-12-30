@@ -1,5 +1,3 @@
-<img src="ui/brand.png" width="72" alt="Scabera hat">
-
 # Scabera Code
 
 **All your AI subscriptions and local models in one desktop app.**
@@ -8,7 +6,7 @@ Use ChatGPT, Claude, Gemini and Mistral alongside the models on your computer. S
 
 [Take the tour](https://code.scabera.com/) · [Run on Windows](#run-on-windows) · [Connect your subscriptions](#connect-your-subscriptions)
 
-![Scabera Code with Qwen selected and ChatGPT, Claude, Gemini, Mistral, Ollama, LM Studio and Unsloth Studio in the sidebar](docs/images/code.png)
+[![Qwen writes release notes and Llama suggests a title in the same local conversation](docs/images/switch.png)](https://code.scabera.com/#tour)
 
 ## Why I built Scabera Code
 
@@ -37,6 +35,8 @@ npm start
 For local replies, run **Ollama** or **LM Studio** locally. With **Unsloth Studio’s llama.cpp runtime** installed, you can load a GGUF from the picker with Studio closed. Open **Model setup** in the model picker for installation and connection steps.
 
 ## Connect your subscriptions
+
+![Scabera Code with Qwen selected and ChatGPT, Claude, Gemini, Mistral, Ollama, LM Studio and Unsloth Studio in the sidebar](docs/images/code.png)
 
 AI replies can be incomplete, wrong or out of date. Check factual claims against independent sources before relying on them.
 

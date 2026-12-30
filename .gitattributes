@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.png -text -diff
+# Keep signed-off document bytes stable when checking out on Windows.
+/LICENSE text eol=lf
+/THIRD_PARTY_NOTICES.md text eol=lf
+/docs/EDITION.md text eol=lf
+/docs/SOURCE-SCOPE.md text eol=lf
+/src/preload.cjs text eol=lf
+/ui/index.html text eol=lf
+/ui/brand.png -text -diff
+/scripts/mac-smoke.sh text eol=lf

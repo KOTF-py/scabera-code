@@ -1,0 +1,35 @@
+.routeLine,.outcomes,.turnActions{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:12px;color:var(--muted)}
+.outcomes{margin-top:9px;gap:2px}
+.outcomes span{margin-left:5px;font-size:11.5px}
+.outcomes button,.turnActions button{padding:5px 7px;display:inline-flex;align-items:center;gap:6px}
+.outcomes .verdict,.outcomes button[aria-pressed=true]{background:var(--pale);color:var(--accent-ink)}
+.turnActions{margin:8px 0 2px}
+.turnActions button{border:1px solid var(--line);background:var(--surface);padding:6px 10px}
+.turnActions button:hover:not(:disabled){background:var(--pale)}
+.turnActions button,.routeLine button{color:var(--green)}
+.routeLine{margin:0 6px 8px;line-height:1.55}
+.routeLine button{margin-left:auto}
+dialog.checks,dialog.memory,dialog.escalate{width:min(590px,90vw);font-size:13px}
+.checkBody textarea,.escalate textarea,.escalate select{padding:10px 12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:10px;width:100%;user-select:text;resize:vertical;min-height:44px}
+.checkBody textarea{font:13px/1.6 Consolas,monospace}
+.checkBody textarea:focus,.escalate textarea:focus,.escalate select:focus{outline:2px solid var(--focus);outline-offset:-2px}
+.testRow{margin-top:9px;padding:12px;background:var(--surface);border:1px solid var(--line);border-radius:12px;line-height:1.6;overflow-wrap:anywhere;user-select:text}
+.testRow strong{margin-left:auto;color:var(--green)}
+.testRow small{font-size:12px;color:var(--muted)}
+.testRow code{font:12px/1.6 Consolas,monospace}
+.checkBody .testRow label{cursor:pointer}
+.checkLabel{margin:16px 0 7px;font-weight:600}
+.fileLabel{position:relative;cursor:pointer;margin-left:auto;color:var(--green);font-size:12px;overflow:hidden;padding:4px}
+.fileLabel input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%}
+.fileLabel:focus-within{box-shadow:inset 0 0 0 2px var(--focus)}
+.testRow .pass,.outcomes .pass{color:var(--success)}
+.testRow .fail,.outcomes .fail{color:var(--danger)}
+.outcomes .verdict.fail{background:var(--danger-bg)}
+.checks .results,.escalate .results,.memory .results{padding-right:7px}
+.escalate .results label{display:block;font-weight:600;margin:8px 0}
+.escalate .results textarea{line-height:1.5}
+@media(max-width:820px){
+  .controls .modes button{padding:6px 7px}
+  .controls .modes button svg{display:none}
+  .controls .picker{padding:7px 5px}
+}

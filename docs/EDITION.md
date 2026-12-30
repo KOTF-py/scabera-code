@@ -1,6 +1,6 @@
 # Scabera Code 0.6.2
 
-Chat with a local model, connect a supported subscription or compare answers to one question. This repository builds one desktop application. You supply the local runtime and models or install an agent and sign in with your own account.
+Bring your AI subscriptions and local models together in one desktop app. Switch models in the same conversation and choose whether to include recent messages. Install a local runtime or sign in with your own account through a supported agent.
 
 ## Personal use
 

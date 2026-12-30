@@ -2,27 +2,25 @@
 
 # Scabera Code
 
-Use your AI subscriptions and local models in one desktop app. Test code from several models against the same cases and let **Auto** use the results to choose a local model next time.
+**All your AI subscriptions and local models in one desktop app.**
 
-[Take the tour](https://code.scabera.com/) · [Run on Windows](#run-on-windows) · [Explore the engine](src/engine.mjs)
+Use ChatGPT, Claude, Gemini and Mistral alongside the models on your computer. Switch models in the same conversation. Choose whether the next model gets the recent messages or just your new prompt.
 
-[Free for personal, noncommercial use](#personal-use) · [License](LICENSE)
+[Take the tour](https://code.scabera.com/) · [Run on Windows](#run-on-windows) · [Connect your subscriptions](#connect-your-subscriptions)
 
-[Scabera](https://scabera.com/apps/code) · [The story](https://maouhoub.com/insights/why-i-built-scabera-code/) · [More projects](https://maouhoub.com/work/#scabera-code) · [Scabera Marketing](https://github.com/KOTF-py/scabera-marketing)
+![Scabera Code with Qwen selected and ChatGPT, Claude, Gemini, Mistral, Ollama, LM Studio and Unsloth Studio in the sidebar](docs/images/code.png)
 
-## Why Scabera Code?
+## Why I built Scabera Code
 
-I wanted all my AI models in one window. I had a few subscriptions and a bunch of models on my computer. I wanted to see how much of each plan I had left and pick a local model whenever I liked.
+I started Scabera because I wanted all my AI models in one window. I already paid for subscriptions. I also had models sitting on my computer. Somehow, changing models still meant changing apps, copying messages and figuring out how much of each plan I had left.
 
 Even finding a model I’d already downloaded was a pain. I could see it in Unsloth Studio. Why did I need to open Studio again just to use it somewhere else?
 
-Scabera Code connects to the tools you’ve already installed. I can switch between local models and my subscriptions, check the limits each provider reports and decide exactly which reply to carry forward.
+Now I can start a conversation with a local model, switch to Claude halfway through and come back to a model on my computer. The conversation stays in one place. I decide how much of it goes to Claude.
 
-I also wanted to know which answers I could actually use. I asked two models to remove duplicate tags from an array. Both gave me plausible JavaScript. One returned another function where I needed an array.
+[The full story](https://maouhoub.com/insights/why-i-built-scabera-code/) · [Scabera](https://scabera.com/apps/code) · [More projects](https://maouhoub.com/work/#scabera-code) · [Scabera Marketing](https://github.com/KOTF-py/scabera-marketing)
 
-![Scabera Code running the same three JavaScript checks on two local answers](docs/images/code.png)
-
-*Qwen 3.5 4B passed all three checks on this prompt. Llama 3.2 1B passed none. This is one local run. A different question can give a different result.*
+[Free for personal, noncommercial use](#personal-use) · [License](LICENSE)
 
 ## Run on Windows
 
@@ -55,29 +53,17 @@ Choose **Connect subscriptions** on the home screen. Turn off **Local only** for
 
 Access and billing depend on the client and your plan. **Usage & limits** shows what the provider reports. Check the recipients, history setting and possible overage charges before you press **Send** or **Enter**. Either sends the message immediately. [Connection and privacy details](docs/EDITION.md#connect-a-subscription)
 
-## Start with a skill
+## Switch models mid-conversation
 
-Open **Skill library** for [24 editable coding skills](skills/README.md). For example, choose **Find the root cause** and **Add to prompt**. Paste the smallest example that fails and describe what you expected. Edit the instructions before you send. The skill only sees what you include in the conversation.
+Say you’ve been working through a problem locally. You want another take from Claude, but your earlier messages contain private notes.
 
-## Check a solution
+1. Open the model picker with **Ctrl+M** and select a connected Claude model.
+2. Turn off **Include previous messages**. Check that the composer says **Message only**, then type a self-contained question without the private details.
+3. After the reply, turn **Local only** back on and pick a local model. Turn history back on to continue with the recent conversation.
 
-Select **Compare**, choose two models and send the same prompt to both.
+Open **Usage & limits** to check the readings each provider shares. Claude reports limits with replies. Vibe doesn’t report plan limits. Each account keeps its own billing and allowance.
 
-> Write a single JavaScript function uniqueTags(tags) that removes duplicate strings from an array, preserving the first occurrence and the original order. Return only the synchronous function in one JavaScript code block, with no prose.
-
-Open **Check JavaScript**. Paste these expressions and choose **Run checks**.
-
-```js
-JSON.stringify(uniqueTags(["js","css","js"])) === '["js","css"]'
-uniqueTags([]).length === 0
-uniqueTags(["X","x"]).length === 2
-```
-
-You can also load a [supported project test file](docs/EDITION.md#check-javascript). Choose **Continue from this reply** to keep one answer in the follow-up. **Agent activity** shows the context that went into each request.
-
-## Choose a model automatically
-
-Select **Auto** and type a prompt. Code suggests a local model based on the task, your ratings and prior checks. **Model memory** shows the evidence and lets you clear it. To get a second opinion, choose **Ask a cloud model**, review the text and pick a destination. Auto never escalates silently.
+The [24 editable coding skills](skills/README.md) work with the same model picker. Open **Skill library**, choose a skill and edit the instructions before sending.
 
 <details>
 <summary>Test and package a private Windows build</summary>
